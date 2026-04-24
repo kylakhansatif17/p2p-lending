@@ -2,3 +2,16 @@
 2026-04-22 22:09:07 [INFO ] com.p2p.service.LoanService - Start createLoan
 2026-04-22 22:09:07 [INFO ] com.p2p.service.LoanService - Start createLoan
 2026-04-22 22:09:07 [INFO ] com.p2p.service.LoanService - Start createLoan
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Memulai pengajuan loan, amount: 1000
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Borrower terverifikasi OK
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Amount valid OK: 1000
+2026-04-24 22:38:57 [WARN ] com.p2p.service.LoanService - Loan REJECTED - credit score: 500 < 600
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Memulai pengajuan loan, amount: 1000
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Borrower terverifikasi OK
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Amount valid OK: 1000
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Loan APPROVED - credit score: 700 >= 600
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Memulai pengajuan loan, amount: 0
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Borrower terverifikasi OK
+2026-04-24 22:38:57 [ERROR] com.p2p.service.LoanService - Amount tidak valid: 0 - harus lebih dari 0
+2026-04-24 22:38:57 [INFO ] com.p2p.service.LoanService - Memulai pengajuan loan, amount: 1000
+2026-04-24 22:38:57 [WARN ] com.p2p.service.LoanService - Borrower tidak terverifikasi - KYC gagal
